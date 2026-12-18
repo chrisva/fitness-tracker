@@ -1,13 +1,13 @@
 {
   "today": {
-    "steps": 6762,
-    "calories": 2634,
-    "heartRate": 74,
+    "steps": 6564,
+    "calories": 2598,
+    "heartRate": 65,
     "sleep": {
-      "hours": 9,
-      "minutes": 55
+      "hours": 7,
+      "minutes": 33
     },
-    "_updated": "2026-12-18T07:35:32Z"
+    "_updated": "2026-12-18T14:34:18Z"
   },
   "trends": {
     "steps": {
